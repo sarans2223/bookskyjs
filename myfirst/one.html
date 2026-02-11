@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="one.css">
+</head>
+<body>
+    <div id="navbar"><h1 style="padding: 15px; color: whitesmoke;">Booksky</h1></div>
+<div id="container">
+    <div class="books">
+        <h2>Name of the book</h2>
+        <h4>Author</h4>
+        <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Consequuntur eveniet, eligendi iure eaque repellat recusandae quam accusamus eum cum expedita corporis molestiae quisquam temporibus fugit necessitatibus adipisci ipsum sed quis!
+        </p>
+        <button class="del" onclick="del(event)">Delete</button>
+    </div>
+    <button id="btn" onclick="openpop()">+</button>
+</div>
+<div id="overlay"></div>
+<div id="pop">
+    <h3 style="margin-bottom: 5%;">Add Details</h3>
+    <form>
+        <input id="bookname" type="text" placeholder="enter the name of the book"><br>
+        <input id="author" type="text" placeholder="enter the name of author"><br>
+        <textarea id="desc" placeholder="enter the details of book "></textarea>
+    </form>
+    <button class="add" >Add</button>      
+    <button class="back" onclick="back()">Cancel</button>
+</div>
+    </body>
+    <script src="one.js"></script>
+</html>
